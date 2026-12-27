@@ -1,0 +1,12 @@
+numpy
+pandas
+scikit-learn
+scipy
+matplotlib
+requests
+# optional (the code detects what is installed and says what it skipped)
+pyarrow        # parquet; csv.gz fallback exists
+lightgbm       # extra learner
+xgboost        # extra learner
+statsmodels    # mixed-effects summary; cell-demeaned OLS fallback exists
+sourmash       # only for lineage MODE = "sketch" in notebook 05 (pip install in that notebook; needs Internet On)
